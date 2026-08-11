@@ -1,0 +1,209 @@
+.appShell {
+  width: min(100% - 32px, 960px);
+  margin: 0 auto;
+  padding: 44px 0 64px;
+}
+
+.practiceHeader,
+.exerciseCard {
+  border: 1px solid #ddd6fe;
+  border-radius: 22px;
+  background: rgb(255 255 255 / 94%);
+  box-shadow: 0 20px 50px rgb(76 29 149 / 9%);
+}
+
+.practiceHeader {
+  margin-bottom: 22px;
+  padding: 30px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #7c3aed;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.practiceHeader h1,
+.exerciseHeading h2,
+.todoTitle {
+  color: #24183b;
+}
+
+.practiceHeader h1 {
+  margin: 0;
+  font-size: clamp(30px, 6vw, 46px);
+  letter-spacing: -0.04em;
+}
+
+.intro {
+  max-width: 680px;
+  margin: 14px 0 22px;
+  color: #625a71;
+}
+
+.fileOrder {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 18px 16px 44px;
+  border-radius: 14px;
+  background: #f5f3ff;
+}
+
+.answerPath {
+  margin: 14px 0 0;
+  color: #625a71;
+  font-size: 14px;
+}
+
+code {
+  color: #5b21b6;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.92em;
+}
+
+.exerciseCard {
+  padding: 26px;
+}
+
+.exerciseHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.exerciseHeading h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.summary {
+  margin: 7px 0 0;
+  color: #625a71;
+}
+
+.countBadge {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  padding: 8px 13px;
+  border-radius: 999px;
+  color: #5b21b6;
+  background: #ede9fe;
+  font-size: 14px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.todoList {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #e8e3f2;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.todoCopy {
+  min-width: 0;
+}
+
+.todoMeta {
+  margin: 0 0 5px;
+  color: #8b7e9f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.todoTitle {
+  margin: 0;
+  font-weight: 700;
+}
+
+.todoRow.completed .todoTitle {
+  color: #8b7e9f;
+  text-decoration: line-through;
+}
+
+.button {
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 1px solid #c4b5fd;
+  border-radius: 11px;
+  color: #5b21b6;
+  background: #fff;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.button:focus-visible {
+  outline: 3px solid rgb(124 58 237 / 24%);
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.buttonPrimary {
+  color: #fff;
+  background: #7c3aed;
+}
+
+.buttonPrimary:hover {
+  color: #fff;
+  background: #6d28d9;
+}
+
+.exerciseFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+  .appShell {
+    width: min(100% - 20px, 960px);
+    padding: 20px 0 36px;
+  }
+
+  .practiceHeader,
+  .exerciseCard {
+    padding: 20px;
+    border-radius: 17px;
+  }
+
+  .exerciseHeading,
+  .todoRow {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .countBadge {
+    width: fit-content;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
