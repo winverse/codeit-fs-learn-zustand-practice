@@ -19,7 +19,7 @@ const sessions = [
   },
   {
     id: 'zustand-shallow',
-    label: 'selector 구독 최적화',
+    label: '객체 selector 안정화',
     component: lazy(() => import('@/features/zustand-shallow/index.jsx')),
   },
 ];

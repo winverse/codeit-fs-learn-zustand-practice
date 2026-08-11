@@ -6,7 +6,7 @@ export default function ZustandShallowPractice() {
     <div className="sessionContent">
       <PracticeGuide
         number="04"
-        title="selector 구독 최적화"
+        title="객체 selector 안정화"
         description="완성된 store는 그대로 두고 컴포넌트의 selector 구독 방식만 바꿉니다."
         files={['src/features/zustand-shallow/TodoExercise.jsx']}
         startState="여러 값과 action을 개별 selector로 구독하고 있어 화면과 버튼은 이미 동작합니다."
