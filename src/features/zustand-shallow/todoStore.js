@@ -1,16 +1,10 @@
 import { produce } from 'immer';
 import { create } from 'zustand';
 import { devtools } from 'zustand/middleware';
-
-const initialTodos = [
-  { id: 1, title: '강의 노트 정리하기', completed: false },
-  { id: 2, title: '실습 코드 실행하기', completed: true },
-  { id: 3, title: '퀴즈 오답 복습하기', completed: false },
-];
+import { createInitialTodos } from '@/features/shared/todoData.js';
 
 const createTodoStore = (set) => ({
-  todos: initialTodos,
-
+  todos: createInitialTodos(),
   toggleTodo: (todoId) =>
     set(
       produce((state) => {
@@ -23,7 +17,6 @@ const createTodoStore = (set) => ({
       false,
       'todos/toggleTodo',
     ),
-
   clearCompleted: () =>
     set(
       produce((state) => {
@@ -36,7 +29,7 @@ const createTodoStore = (set) => ({
 
 export const useTodoStore = create(
   devtools(createTodoStore, {
-    name: 'todoPracticeStore',
+    name: 'todoShallowPracticeStore',
     enabled: import.meta.env.DEV,
   }),
 );
