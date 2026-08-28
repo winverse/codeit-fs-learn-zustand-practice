@@ -11,7 +11,7 @@ const createTodoStore = (set) => ({
           todo.id === todoId ? { ...todo, completed: !todo.completed } : todo,
         ),
       }),
-      false,
+      undefined,
       'todos/toggleTodo',
     ),
   clearCompleted: () =>
@@ -19,7 +19,7 @@ const createTodoStore = (set) => ({
       (state) => ({
         todos: state.todos.filter((todo) => !todo.completed),
       }),
-      false,
+      undefined,
       'todos/clearCompleted',
     ),
 });

@@ -14,7 +14,7 @@ const sessions = [
   },
   {
     id: 'zustand-immer',
-    label: 'Immer action 리팩터링',
+    label: 'Immer middleware 적용',
     component: lazy(() => import('@/features/zustand-immer/index.jsx')),
   },
   {

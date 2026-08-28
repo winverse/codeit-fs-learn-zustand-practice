@@ -17,7 +17,7 @@ const createTodoStore = (set) => ({
     })),
 });
 
-// TODO 2: 두 set 호출을 set(updater, false, 'action 이름') 형태로 바꾸세요.
+// TODO 2: 두 set 호출을 set(updater, undefined, 'action 이름') 형태로 바꾸세요.
 // action 이름은 각각 'todos/toggleTodo', 'todos/clearCompleted'입니다.
 // TODO 3: createTodoStore를 devtools로 감싸고
 // name: 'todoDevtoolsPracticeStore', enabled: import.meta.env.DEV를 지정하세요.

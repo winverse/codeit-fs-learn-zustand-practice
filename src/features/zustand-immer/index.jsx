@@ -6,12 +6,13 @@ export default function ZustandImmerPractice() {
     <div className="sessionContent">
       <PracticeGuide
         number="03"
-        title="Immer action 리팩터링"
-        description="DevTools 연결과 동작을 유지하면서 불변 업데이트 코드를 produce로 바꿉니다."
+        title="Immer middleware로 action 리팩터링"
+        description="Zustand의 Immer middleware를 적용하고 action을 draft 변경 방식으로 바꿉니다."
         files={['src/features/zustand-immer/todoStore.js']}
         startState="map과 filter를 사용한 불변 업데이트와 DevTools action 이름이 이미 동작합니다."
         tasks={[
-          'produce를 가져와 toggleTodo를 draft 변경 방식으로 바꿉니다.',
+          'immer middleware를 가져와 createTodoStore에 적용합니다.',
+          'toggleTodo를 draft 변경 방식으로 바꿉니다.',
           'clearCompleted도 draft 변경 방식으로 바꾸고 action 이름을 유지합니다.',
           '모듈에 준비된 초기 데이터는 직접 변경하지 않습니다.',
         ]}
