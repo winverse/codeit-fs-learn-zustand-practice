@@ -34,7 +34,7 @@ function App() {
   return (
     <div className="appShell">
       <header className="practiceHeader">
-        <p className="eyebrow">22. Zustand</p>
+        <p className="eyebrow">23. Zustand</p>
         <h1>Zustand 단계별 실습</h1>
         <p className="intro">
           강의 순서대로 버튼을 선택하고 각 폴더의 <code>TODO</code>를

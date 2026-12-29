@@ -2,7 +2,7 @@ import { createInitialTodos } from '@/features/shared/todoData.js';
 import TodoPanel from '@/features/shared/TodoPanel.jsx';
 
 // TODO 2: createInitialTodos import와 아래 세 const를 제거하세요.
-// useTodoStore를 가져온 뒤 컴포넌트 안에서 todos와 두 action을 각각 구독합니다.
+// useTodoStore를 가져온 뒤 컴포넌트 안에서 todos와 두 action을 하나씩 꺼냅니다.
 const todos = createInitialTodos();
 const toggleTodo = () => {};
 const clearCompleted = () => {};

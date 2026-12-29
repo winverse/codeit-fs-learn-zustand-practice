@@ -7,12 +7,12 @@ export default function ZustandShallowPractice() {
       <PracticeGuide
         number="04"
         title="객체 selector 안정화"
-        description="완성된 store는 그대로 두고 컴포넌트의 selector 구독 방식만 바꿉니다."
+        description="완성된 store는 그대로 두고 컴포넌트에서 값을 꺼내는 코드만 바꿉니다."
         files={['src/features/zustand-shallow/TodoExercise.jsx']}
-        startState="여러 값과 action을 개별 selector로 구독하고 있어 화면과 버튼은 이미 동작합니다."
+        startState="값과 action을 하나씩 꺼내고 있어 화면과 버튼은 이미 동작합니다."
         tasks={[
-          '남은 수는 숫자를 직접 반환하는 primitive selector로 구독합니다.',
-          'todos와 두 action은 useShallow로 감싼 객체 selector로 구독합니다.',
+          '남은 개수는 selector 안에서 세어 숫자로 꺼냅니다.',
+          'todos와 두 action은 객체 하나로 묶고 useShallow로 감쌉니다.',
         ]}
         successCriteria={[
           '첫 미완료 항목을 누르면 남은 수가 2개에서 1개로, 다시 누르면 2개로 바뀝니다.',

@@ -7,15 +7,15 @@ export default function ZustandStorePractice() {
       <PracticeGuide
         number="01"
         title="Zustand store와 action"
-        description="기본 store action을 불변 업데이트로 구현하고 컴포넌트를 selector로 연결합니다."
+        description="store의 action 두 개를 완성하고 컴포넌트에서 꺼내 씁니다."
         files={[
           'src/features/zustand-store/todoStore.js',
           'src/features/zustand-store/TodoExercise.jsx',
         ]}
         startState="할 일 3개와 남은 할 일 2개는 보이지만 버튼을 눌러도 상태가 바뀌지 않습니다."
         tasks={[
-          'toggleTodo는 map과 객체 전개, clearCompleted는 filter로 구현합니다.',
-          '컴포넌트에서 todos와 두 action을 각각 selector로 구독합니다.',
+          'toggleTodo는 map()으로, clearCompleted는 filter()로 새 배열을 만듭니다.',
+          '컴포넌트에서 todos와 두 action을 store에서 하나씩 꺼냅니다.',
         ]}
         successCriteria={[
           '첫 미완료 항목을 누르면 남은 수가 2개에서 1개로, 다시 누르면 2개로 바뀝니다.',
